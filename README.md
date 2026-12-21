@@ -1,55 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A237E,100:00BCD4&height=200&section=header&text=Mohammed%20Aakif&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Mohammed Aakif" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A237E,100:00BCD4&height=220&section=header&text=Mohammed%20Aakif&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=A2Z%20Apps&descSize=18&descAlignY=56" width="100%" alt="Mohammed Aakif" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00BCD4&center=true&vCenter=true&width=435&lines=Android+%26+Flutter+Developer;Creator+of+A2Z+Apps;Building+tools+for+mobile+shops;From+Vaniyambadi%2C+Tamil+Nadu" alt="Android and Flutter developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=00BCD4&center=true&vCenter=true&width=435&lines=Android+%26+Flutter+Developer;Creator+of+A2Z+Apps;Building+tools+for+mobile+shops;From+Vaniyambadi%2C+Tamil+Nadu" alt="Android and Flutter developer" />
 
-</div>
+I build practical apps for mobile shops and everyday users,<br>
+shaped by real experience in the mobile accessories business.
 
-I build practical apps for mobile shops and everyday users under the **A2Z** brand, shaped by real experience in the mobile accessories business.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A237E,50:00BCD4,100:1A237E&height=3" width="100%" alt="" />
 
-## 🚀 Featured Projects
+## 🚀 My Apps
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&duration=2500&pause=4000&color=00BCD4&center=true&vCenter=true&width=420&lines=A2Z+DroidHub" alt="A2Z DroidHub" />
 
-### 📱 A2Z DroidHub
+**📱 All-in-one Android toolbox**<br>
+Device info and everyday utilities in one app
 
-**All-in-one Android toolbox**<br>
-Device info and everyday utilities in one clean app
+<img src="https://img.shields.io/github/v/release/princemdaakif/A2Z-DroidHub?style=flat-square&label=Latest&color=00BCD4" alt="Latest version" />
+<img src="https://img.shields.io/github/downloads/princemdaakif/A2Z-DroidHub/total?style=flat-square&label=Downloads&color=1A237E" alt="Downloads" />
+<img src="https://img.shields.io/github/last-commit/princemdaakif/A2Z-DroidHub?style=flat-square&label=Updated&color=2EA44F" alt="Last updated" />
 
-<a href="https://github.com/princemdaakif/A2Z-DroidHub/releases/latest/download/A2Z-DroidHub-full.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download A2Z DroidHub APK" /></a>
-<a href="https://github.com/princemdaakif/A2Z-DroidHub"><img src="https://img.shields.io/badge/View_Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View source" /></a>
+<a href="https://github.com/princemdaakif/A2Z-DroidHub/releases/latest/download/A2Z-DroidHub-full.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download A2Z DroidHub" /></a>
+<a href="https://github.com/princemdaakif/A2Z-DroidHub"><img src="https://img.shields.io/badge/View_Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="A2Z DroidHub source" /></a>
 
-<img src="https://img.shields.io/github/v/release/princemdaakif/A2Z-DroidHub?style=flat-square&label=Latest&color=00BCD4" alt="Latest release" />
-<img src="https://img.shields.io/github/downloads/princemdaakif/A2Z-DroidHub/total?style=flat-square&label=Downloads&color=1A237E" alt="Total downloads" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A237E,50:00BCD4,100:1A237E&height=3" width="100%" alt="" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&duration=2500&pause=4000&color=00BCD4&center=true&vCenter=true&width=420&lines=A2Z+GlassFinder+Pro" alt="Glass Finder" />
 
-### 🔍 A2Z GlassFinder Pro
+**🔍 Screen guard and UV glass finder**<br>
+Find the right glass by phone model, made for mobile shops
 
-**Tempered glass model finder**<br>
-Helps shop staff quickly find the right glass for any listed phone model
+<img src="https://img.shields.io/github/v/release/princemdaakif/GLASS-FINDER-PRO?style=flat-square&label=Latest&color=00BCD4" alt="Latest version" />
+<img src="https://img.shields.io/github/downloads/princemdaakif/GLASS-FINDER-PRO/total?style=flat-square&label=Downloads&color=1A237E" alt="Downloads" />
+<img src="https://img.shields.io/github/last-commit/princemdaakif/GLASS-FINDER-PRO?style=flat-square&label=Updated&color=2EA44F" alt="Last updated" />
 
-</div>
+<a href="https://github.com/princemdaakif/GLASS-FINDER-PRO/releases/latest"><img src="https://img.shields.io/badge/⬇_Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download Glass Finder" /></a>
+<a href="https://github.com/princemdaakif/GLASS-FINDER-PRO"><img src="https://img.shields.io/badge/View_Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Glass Finder source" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A237E,50:00BCD4,100:1A237E&height=3" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
-## 🎯 What I Focus On
-
-- Simple, fast apps that non-technical users can pick up easily
-- Practical workflows that save time at the shop counter
-- Offline-friendly tools for daily use
+<img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,firebase,androidstudio,github&perline=6" alt="Kotlin, Flutter, Dart, Firebase, Android Studio, GitHub" />
 
 ## 📫 Connect
 
-[![Instagram](https://img.shields.io/badge/Instagram-@princemdaakif-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/princemdaakif)
+<a href="https://instagram.com/princemdaakif"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://github.com/princemdaakif"><img src="https://img.shields.io/badge/Follow_on_GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
-⭐ *If you find my projects useful, give them a star!*
+⭐ *Like an app? Star its repo!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BCD4,100:1A237E&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BCD4,50:1A237E,100:0D1117&height=120&section=footer" width="100%" alt="" />
+
+</div>
