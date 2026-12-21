@@ -55,14 +55,14 @@ Backup and restore, file sharing, APK backup and Telegram cloud backup
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&duration=2500&pause=4000&color=00BCD4&center=true&vCenter=true&width=420&lines=A-TOOL" alt="A-TOOL" />
 
-**🧰 Another tool from my workshop**<br>
-Open the repository to explore it
+**💻 Tool for PC**<br>
+Made for computers, not Android phones
 
 <img src="https://img.shields.io/github/v/release/princemdaakif/A-TOOL?style=flat-square&label=Latest&color=00BCD4" alt="Latest" />
 <img src="https://img.shields.io/github/downloads/princemdaakif/A-TOOL/total?style=flat-square&label=Downloads&color=00BCD4" alt="Downloads" />
 <img src="https://img.shields.io/github/last-commit/princemdaakif/A-TOOL?style=flat-square&label=Updated&color=00BCD4" alt="Updated" />
 
-<a href="https://github.com/princemdaakif/A-TOOL/releases/latest"><img src="https://img.shields.io/badge/⬇_Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download A-TOOL" /></a>
+<a href="https://github.com/princemdaakif/A-TOOL/releases/latest"><img src="https://img.shields.io/badge/⬇_Download_for_PC-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Download A-TOOL for PC" /></a>
 <a href="https://github.com/princemdaakif/A-TOOL"><img src="https://img.shields.io/badge/View_Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="A-TOOL source" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A237E,50:00BCD4,100:1A237E&height=3" width="100%" alt="" />
