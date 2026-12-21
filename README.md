@@ -1,6 +1,10 @@
-# Hi, I’m Mohammed Aakif 👋
+<div align="center">
 
-**Android & Flutter App Developer** · Vaniyambadi, Tamil Nadu, India 🇮🇳
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A237E,100:00BCD4&height=200&section=header&text=Mohammed%20Aakif&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Mohammed Aakif" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00BCD4&center=true&vCenter=true&width=435&lines=Android+%26+Flutter+Developer;Creator+of+A2Z+Apps;Building+tools+for+mobile+shops;From+Vaniyambadi%2C+Tamil+Nadu" alt="Android and Flutter developer" />
+
+</div>
 
 I build practical apps for mobile shops and everyday users under the **A2Z** brand, shaped by real experience in the mobile accessories business.
 
@@ -31,3 +35,5 @@ I build practical apps for mobile shops and everyday users under the **A2Z** bra
 [![Instagram](https://img.shields.io/badge/Instagram-@princemdaakif-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/princemdaakif)
 
 ⭐ *If you find my projects useful, give them a star!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BCD4,100:1A237E&height=110&section=footer" width="100%" alt="" />
