@@ -10,11 +10,27 @@ I build practical apps for mobile shops and everyday users under the **A2Z** bra
 
 ## 🚀 Featured Projects
 
-| Project | What it does |
-|---|---|
-| 📱 [**A2Z DroidHub**](https://github.com/princemdaakif/A2Z-DroidHub) | All-in-one Android toolbox with device info and everyday utilities. [Download APK](https://github.com/princemdaakif/A2Z-DroidHub/releases/latest/download/A2Z-DroidHub-full.apk) |
-| 🔍 **A2Z GlassFinder Pro** | Helps shop staff quickly find the right tempered glass for a phone model |
-| 🧾 **BillBuddy Pro** | Billing app with GST, barcode/IMEI scan, Bluetooth printing and WhatsApp invoices |
+<div align="center">
+
+### 📱 A2Z DroidHub
+
+**All-in-one Android toolbox**<br>
+Device info and everyday utilities in one clean app
+
+<a href="https://github.com/princemdaakif/A2Z-DroidHub/releases/latest/download/A2Z-DroidHub-full.apk"><img src="https://img.shields.io/badge/⬇_Download_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download A2Z DroidHub APK" /></a>
+<a href="https://github.com/princemdaakif/A2Z-DroidHub"><img src="https://img.shields.io/badge/View_Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="View source" /></a>
+
+<img src="https://img.shields.io/github/v/release/princemdaakif/A2Z-DroidHub?style=flat-square&label=Latest&color=00BCD4" alt="Latest release" />
+<img src="https://img.shields.io/github/downloads/princemdaakif/A2Z-DroidHub/total?style=flat-square&label=Downloads&color=1A237E" alt="Total downloads" />
+
+---
+
+### 🔍 A2Z GlassFinder Pro
+
+**Tempered glass model finder**<br>
+Helps shop staff quickly find the right glass for any listed phone model
+
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -27,7 +43,7 @@ I build practical apps for mobile shops and everyday users under the **A2Z** bra
 ## 🎯 What I Focus On
 
 - Simple, fast apps that non-technical users can pick up easily
-- Billing, GST and WhatsApp-friendly workflows for small shops
+- Practical workflows that save time at the shop counter
 - Offline-friendly tools for daily use
 
 ## 📫 Connect
